@@ -1,6 +1,6 @@
 # treffpunktneun.de
 
-Website von **Treff.9** in Bevern – Raumvermietung (Saal & Kneipe), Bar, Catering und Technik.
+Website von **Treff.9** in Bevern – Raumvermietung (Saal & „Ollis Wohnzimmer“), Bar, Catering und Technik.
 Reine HTML-Seite, kostenlos über GitHub Pages. Kein CMS, keine Cookies, kein Tracking.
 
 ---
@@ -13,7 +13,7 @@ Reine HTML-Seite, kostenlos über GitHub Pages. Kein CMS, keine Cookies, kein Tr
 |---|---|
 | `titel.jpg` | großes Bild ganz oben (quer, mind. 1920 px breit) |
 | `saal.jpg` | Karte „Der Saal“ (4:3) |
-| `kneipe.jpg` | Karte „Die Kneipe“ (4:3) |
+| `kneipe.jpg` | Karte „Ollis Wohnzimmer“ (4:3) |
 
 Fehlt ein Bild, zeigt die Seite automatisch eine warme Farbfläche – nichts geht kaputt.
 
@@ -54,7 +54,7 @@ Bestehende A-/AAAA-Einträge für `@` (alter WordPress-Server) vorher löschen.
 
 - [ ] Impressum: USt-ID ergänzen, sobald vorhanden
 - [ ] Datenschutz vom Datenschutzbeauftragten prüfen lassen
-- [ ] Fotos von der Kneipe ergänzen (`assets/bilder/kneipe.jpg`)
+- [ ] Fotos von Ollis Wohnzimmer ergänzen (`assets/bilder/kneipe.jpg`)
 - [ ] Altes WordPress erst abschalten, wenn die neue Seite unter der Domain läuft
 
 ## Dateien
