@@ -66,5 +66,7 @@ Bestehende A-/AAAA-Einträge für `@` (alter WordPress-Server) vorher löschen.
 | `index.html` | Startseite: Räume, Leistungen, Essen auf Rädern, Galerie, Anfrage, Kontakt |
 | `galerie.html` | alle Fotos |
 | `impressum.html`, `datenschutz.html` | Rechtstexte |
-| `assets/style.css` | Farben und Gestaltung |
+| `assets/style.css` | Farben und Gestaltung (Gold #B38C44 und Grau aus dem Logo) |
+| `assets/logo-treff9*.svg/.png`, `favicon.svg` | Logo für hellen/dunklen Hintergrund, Browser-Symbol |
+| `assets/original/Logo_treff9.eps` | Original-Logo (Druckvorlage) |
 | `assets/site.js` | Menü, Galerie, Formular (nicht ändern) |
