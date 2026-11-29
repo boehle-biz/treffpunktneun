@@ -107,11 +107,9 @@ section { padding: 4.5rem 0; }
 .anlaesse { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.4rem; }
 .anlaesse span { background: var(--weiss); border: 1px solid #0000000f; border-radius: 999px; padding: .45rem 1rem; font-weight: 700; font-size: .95rem; }
 
-/* Essen auf Rädern */
-.essen { background: var(--sand); }
+/* Zweispaltig */
 .zwei { display: grid; grid-template-columns: 1.1fr .9fr; gap: 3rem; align-items: center; }
 @media (max-width: 860px) { .zwei { grid-template-columns: 1fr; gap: 2rem; } }
-.foto.essen-bild { border-radius: var(--radius); aspect-ratio: 5/4; background-image: url(bilder/essen.jpg), linear-gradient(135deg, #e8c89a, #b5713a); }
 .haken { list-style: none; padding: 0; margin: 0 0 1.6rem; }
 .haken li { padding-left: 1.9rem; position: relative; margin-bottom: .55rem; }
 .haken li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--wein); font-weight: 700; }

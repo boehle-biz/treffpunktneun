@@ -1,6 +1,6 @@
 # treffpunktneun.de
 
-Website von **Treff.9** in Bevern – Raumvermietung (Saal & Kneipe), Bar, Catering, Technik und Essen auf Rädern.
+Website von **Treff.9** in Bevern – Raumvermietung (Saal & Kneipe), Bar, Catering und Technik.
 Reine HTML-Seite, kostenlos über GitHub Pages. Kein CMS, keine Cookies, kein Tracking.
 
 ---
@@ -14,7 +14,6 @@ Reine HTML-Seite, kostenlos über GitHub Pages. Kein CMS, keine Cookies, kein Tr
 | `titel.jpg` | großes Bild ganz oben (quer, mind. 1920 px breit) |
 | `saal.jpg` | Karte „Der Saal“ (4:3) |
 | `kneipe.jpg` | Karte „Die Kneipe“ (4:3) |
-| `essen.jpg` | Bereich Essen auf Rädern |
 
 Fehlt ein Bild, zeigt die Seite automatisch eine warme Farbfläche – nichts geht kaputt.
 
@@ -55,7 +54,6 @@ Bestehende A-/AAAA-Einträge für `@` (alter WordPress-Server) vorher löschen.
 
 - [ ] Impressum: USt-ID ergänzen, sobald vorhanden
 - [ ] Datenschutz vom Datenschutzbeauftragten prüfen lassen
-- [ ] Liefergebiet Essen auf Rädern bestätigen (gelb markiert)
 - [ ] Fotos von der Kneipe ergänzen (`assets/bilder/kneipe.jpg`)
 - [ ] Altes WordPress erst abschalten, wenn die neue Seite unter der Domain läuft
 
@@ -63,7 +61,7 @@ Bestehende A-/AAAA-Einträge für `@` (alter WordPress-Server) vorher löschen.
 
 | Datei | Inhalt |
 |---|---|
-| `index.html` | Startseite: Räume, Leistungen, Essen auf Rädern, Galerie, Anfrage, Kontakt |
+| `index.html` | Startseite: Räume, Leistungen, Galerie, Anfrage, Kontakt |
 | `galerie.html` | alle Fotos |
 | `impressum.html`, `datenschutz.html` | Rechtstexte |
 | `assets/style.css` | Farben und Gestaltung (Gold #B38C44 und Grau aus dem Logo) |
