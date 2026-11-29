@@ -53,7 +53,6 @@ Bestehende A-/AAAA-Einträge für `@` (alter WordPress-Server) vorher löschen.
 
 ## ✅ Vor dem Livegang
 
-- [ ] Telefonnummer ergänzen (Startseite „Kontakt“ + Impressum) – gelb markiert
 - [ ] Impressum: USt-ID ergänzen, sobald vorhanden
 - [ ] Datenschutz vom Datenschutzbeauftragten prüfen lassen
 - [ ] Liefergebiet Essen auf Rädern bestätigen (gelb markiert)
