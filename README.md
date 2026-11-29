@@ -56,7 +56,7 @@ Bestehende A-/AAAA-Einträge für `@` (alter WordPress-Server) vorher löschen.
 - [ ] Impressum: USt-ID ergänzen, sobald vorhanden
 - [ ] Datenschutz vom Datenschutzbeauftragten prüfen lassen
 - [ ] Liefergebiet Essen auf Rädern bestätigen (gelb markiert)
-- [ ] Fotos hochladen (siehe oben) – die alte Galerie hat ca. 45 Bilder
+- [ ] Fotos von der Kneipe ergänzen (`assets/bilder/kneipe.jpg`)
 - [ ] Altes WordPress erst abschalten, wenn die neue Seite unter der Domain läuft
 
 ## Dateien
